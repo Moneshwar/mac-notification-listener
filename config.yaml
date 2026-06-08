@@ -1,0 +1,10 @@
+poll_interval_seconds: 2
+
+services:
+
+  GITHUB_PR_APPROVE:
+    enabled: true
+    allowed_senders:
+      - "Abdul Jailani"
+    allowed_repos:
+      - "website"
